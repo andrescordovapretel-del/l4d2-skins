@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models/mj_re4_leon/lashes"
+	"$translucent" "1"
+	"$halflambert" "1"
+}
+

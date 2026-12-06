@@ -1,0 +1,13 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models/mj_re4_leon/torso"
+	
+                 $halflambert "1"
+
+	 "$phong" "0" 
+                 "$phongexponent" "35"
+                 "$phongboost" "0.4"
+                 "$phongfresnelranges" "[.83 .83 .83 ]"
+               
+}
+

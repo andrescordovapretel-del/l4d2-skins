@@ -1,0 +1,14 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models/mj_re4_leon/arms1"
+	"$bumpmap" "models/mj_re4_leon/skin_n" 
+	
+                 $halflambert "1"
+
+	 "$phong" "1" 
+                 "$phongexponent" "35"
+                 "$phongboost" "0.1"
+                 "$phongfresnelranges" "[.83 .83 .83 ]"
+               
+}
+

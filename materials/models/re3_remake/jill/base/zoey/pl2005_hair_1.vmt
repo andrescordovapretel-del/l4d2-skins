@@ -1,0 +1,48 @@
+patch
+{
+
+include "materials/models/survivors/survivors_it_shared.vmt"
+insert
+{
+//Arachnit's super duper cool MLG vmt config, donut steal plz. :(
+//Edited for l4d2 by Majka
+//Basic
+	"$BaseTexture" 			    "models\re3_remake\Jill\Base\Zoey\pl2005_hair_albm"
+	"$BumpMap" 			  "models\re3_remake\Jill\Base\Zoey\pl2005_hair_nrmr"
+	"$PhongExponentTexture"     		"models\re3_remake\Jill\Base\Zoey\pl2005_hair_mask"
+
+//Warp
+//	"$LightWarpTexture"         "models/arachnit/shared/clothes_wrp2"		//< Change as needed
+	"$PhongWarpTexture"         "models\re3_remake\Jill\Base\Zoey\phongwarp_hair2" 		//< Change as needed
+
+//Phong
+	"$Phong"				    "1"
+//	"$PhongBoost"               "50.15125" 	//< Change as needed
+	"$PhongBoost"               "2.0" 	//< Change as needed
+//	"$PhongExponent"            "1" 	//< $PhongExponent overrides $PhongExponentTexture !!!
+	"$PhongFresnelRanges"	    "[0.3 0.6 0.9]"
+//	"$PhongAlbedoTint"          "1"
+	"$PhongAlbedoTint"          "0"
+	"$PhongDisableHalfLambert"  "1"
+	"$NormalmapAlphaPhongMask"  "1"
+
+//Rimlight
+	"$Rimlight" 			    "0"
+
+//Transparency
+	"$Translucent" 			  	"1"
+
+//Other
+	"$Model"                    "1"
+	"$HalfLambert" 			    "0"
+	"$NoDecal" 				    "1"
+	"$AmbientOcclusion" 	    "0"
+	"$NoCull" 				    "1"
+	"$SurfaceProp" 			    "flesh"
+//	"$BlendTintByBaseAlpha"     "1"
+	"$Color2"					"{ 205 205 235 }"	//< RGB colors
+	"$CloakPassEnabled" 		"1" 	//< For SFM and TF2
+//	"$CloakColorTint" 			"[0.4 0.5 1]" // BLU
+//	"$CloakColorTint" 			"[1 0.5 0.4]" // RED
+}
+}

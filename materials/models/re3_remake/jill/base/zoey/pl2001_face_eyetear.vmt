@@ -1,0 +1,45 @@
+patch
+{
+
+include "materials/models/survivors/survivors_it_shared.vmt"
+insert
+{
+//Arachnit's super duper cool MLG vmt config, donut steal plz. :(
+//Edited for l4d2 by Majka
+//Basic
+	"$BaseTexture" 		 "models\re3_remake\Jill\Base\Zoey\black"
+	"$BumpMap" 		 "models\re3_remake\Jill\Base\Zoey\flat_normal"
+//	"$PhongExponentTexture"     "models\re3_remake\Jill\Base\Zoey\flat_exponent"
+
+//Warp
+//	"$LightWarpTexture"         "models\re3_remake\Jill\Base\Zoey\base_m_caucasian_wrp"		//< Change as needed
+
+//Phong
+	"$Phong"				    "1"
+	"$PhongBoost"               "1.5" 	//< Change as needed
+	"$PhongExponent"            "150" 	//< $PhongExponent overrides $PhongExponentTexture !!!
+	"$PhongFresnelRanges"	    "[0.3 0.5 0]"
+	"$PhongAlbedoTint"          "0"
+	"$PhongDisableHalfLambert"  "1"
+	"$NormalmapAlphaPhongMask"  "1"
+
+//Rimlight
+	"$Rimlight" 			    "0"
+
+//Transparency
+	"$Additive" 			  	 "1"
+
+//Other
+	"$Model"                    "1"
+	"$HalfLambert" 			    "0"
+	"$NoDecal" 				    "1"
+	"$AmbientOcclusion" 	    "0"
+	"$NoCull" 				    "0"
+	"$SurfaceProp" 			    "flesh"
+//	"$BlendTintByBaseAlpha"     "1"
+//	"$Color2"					"{ 0 0 0 }"	//< RGB colors
+	"$CloakPassEnabled" 		"1" 	//< For SFM and TF2
+//	"$CloakColorTint" 			"[0.4 0.5 1]" // BLU
+//	"$CloakColorTint" 			"[1 0.5 0.4]" // RED
+}
+}
